@@ -33,3 +33,7 @@ streamlit run app.py
 Kết quả được tự động lưu vào thư mục `output/`:
 - Markdown: `{domain}_{timestamp}.md`
 - JSON: `{domain}_{timestamp}.json`
+
+## License
+
+Dự án được cấp phép theo [MIT License](LICENSE).
